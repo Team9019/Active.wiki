@@ -16,4 +16,4 @@ Also, the last code update was not saved to Git (the one with a commit comment o
 
 **Next stop:  Encoder Driving**
 
-We currently have a time based drive for hitting the jewel.  Since this movement will affect all other movements, it needs to be consistent.  Maybe a 3" movement would do.?
+You currently have a time based drive for hitting the jewel.  It works, but ... since this movement will affect all other movements, it will be better if it is consistent.  Maybe a 3" movement would do.?
