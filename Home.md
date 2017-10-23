@@ -4,11 +4,11 @@
 
 Some observations/recommendations:
 
-With the Hardware declarations all pulled out into a separate java program, it is no longer necessary to have the commands within TeleOp.  They can be replaced with calls to "robot."
+With the Hardware declarations all pulled out into a separate java program, it is no longer necessary to have the commands within TeleOp.  They can be replaced with calls to "robot."  (This is not critical, but a suggestion.)
 
-All the code in Autonomous after init HW and before wait for start could be moved to the HW init method in the HW class.  That keeps the Autonomous code clean and ensures these commands get run regardless of which opmode is being run.
+All the code in Autonomous after init HW and before wait for start could be moved to the Hardware program.  That would keep the Autonomous code clean and ensure these commands get run regardless of which opmode is being run.  (Again, this is not critical to operations, but a suggestion.)
 
-Also, the last code update was not saved to Git (the one with a commit comment of "IT MOVED" =D).  Missing:
+Also, the last code update was not saved to Git (the one with a commit comment of "IT MOVED" =D).  It probably needs a "Push" from SourceTree.?  What I noticed missing:
 * New timer setting for sensing
 * new color ranges
 * comment out of lift block
@@ -16,4 +16,4 @@ Also, the last code update was not saved to Git (the one with a commit comment o
 
 **Next stop:  Encoder Driving**
 
-We currently have a time based drive for hitting the jewel.  Since this movement will affect all other movements, this first one needs to be consistent.  Maybe a 3" movement would do.?
+We currently have a time based drive for hitting the jewel.  Since this movement will affect all other movements, it needs to be consistent.  Maybe a 3" movement would do.?
