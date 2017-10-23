@@ -14,6 +14,6 @@ Also, the last code update was not saved to Git (the one with a commit comment o
 * comment out of lift block
 * restructure of while loop for hitting jewel
 
-Next stop:  Encoder Driving
+**Next stop:  Encoder Driving**
 
 We currently have a time based drive for hitting the jewel.  Since this movement will affect all other movements, this first one needs to be consistent.  Maybe a 3" movement would do.?
