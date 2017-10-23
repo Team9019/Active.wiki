@@ -1,6 +1,4 @@
-# 10/22/17 - Some notes from last week:
-
-**Great Progress!!**
+# # 10/22/17 - Great Progress!
 
 Some observations/recommendations:
 
