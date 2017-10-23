@@ -8,7 +8,7 @@ With the Hardware declarations all pulled out into a separate java program, it i
 
 All the code in Autonomous after init HW and before wait for start could be moved to the HW init method in the HW class.  That keeps the Autonomous code clean and ensures these commands get run regardless of which opmode is being run.
 
-Last code update was not saved (the one with a commit comment of IT WORKS =D.  Missing:
+Last code update was not saved (the one with a commit comment of "IT MOVED" =D.  Missing:
 * New timer setting for sensing
 * new color ranges
 * comment out of lift block
