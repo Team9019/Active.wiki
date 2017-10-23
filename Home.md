@@ -4,13 +4,13 @@ Great Progress!!
 
 Some observations/recommendations:
 
-All the code in Autonomous after init HW and before wait for start could be moved to the HW init method in the HW class.
+With the Hardware declarations all pulled out into a separate java program, it is no longer necessary to have the commands within TeleOp.  They can be replaced with calls to "robot."
+
+All the code in Autonomous after init HW and before wait for start could be moved to the HW init method in the HW class.  That keeps the Autonomous code clean and ensures these commands get run regardless of which opmode is being run.
 
 Last code update was not saved (the one with a commit comment of IT WORKS =D.  Missing:
-
 * New timer setting for sensing
 * new color ranges
 * comment out of lift block
 * restructure of while loop for hitting jewel
 
-References in TeleOp to hardware can be replaced with robot. references
