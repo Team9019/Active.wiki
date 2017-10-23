@@ -1,4 +1,4 @@
-# # 10/22/17 - Great Progress!
+# 10/22/17 - Great Progress!
 
 Some observations/recommendations:
 
