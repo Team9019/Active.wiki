@@ -8,7 +8,7 @@ With the Hardware declarations all pulled out into a separate java program, it i
 
 All the code in Autonomous after init HW and before wait for start could be moved to the Hardware program.  That would keep the Autonomous code clean and ensure these commands get run regardless of which opmode is being run.  (Again, this is not critical to operations, but a suggestion.)
 
-Last code update for "IT MOVED" now shows in Git.
+The last code update for "IT MOVED" now shows in Git.
 
 **Next stop:  Encoder Driving**
 
