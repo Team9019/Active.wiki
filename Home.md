@@ -16,6 +16,6 @@ You currently have a time based drive for hitting the jewel.  It works, but ... 
 
 **Other "To-Do" Tasks**
 
-The code to lift the block looks good.  I say, remove the comment tags and see how she goes.  The code to place the block should then be any easy win for some more progress.
+The code to lift the block looks good.  What do you say you remove the comment tags and see how she goes?  The code to place the block should then be any easy win for some more progress.
 
 Insert code to disable all movements when STOP it pressed, including turning off the sensor LED.
