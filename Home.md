@@ -19,4 +19,5 @@ Also, the last code update was not saved to Git (the one with a commit comment o
 You currently have a time based drive for hitting the jewel.  It works, but ... since this movement will affect all other movements, it will be better if it is consistent.  Maybe a 3" movement would do.?
 
 **Other "To-Do" Tasks**
+
 Insert code to disable all movements when STOP it pressed, including turning off the sensor LED.
