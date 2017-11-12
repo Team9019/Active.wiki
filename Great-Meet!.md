@@ -2,7 +2,7 @@ Yesterday's meet was a great start, and while we still have lots to work on, thi
 
 With next weekend being a qualifying meet, we have some priorities to address this week.
 
-We need to ensure we can do an emergency STOP.  I also think we should work to ensure the color sensor LED does not turn on until after Initialize is pressed.
+**We need to ensure we can do an emergency STOP.  I also think we should work to ensure the color sensor LED does not turn on until after Initialize is pressed.**
 
 A few other observations:
 * Can we prevent the block from being dropped in between Autonomous and TeleOp?
